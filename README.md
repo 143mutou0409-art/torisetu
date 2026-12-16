@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>モノカルテ</title>
+<title>トリセツサーチ</title>
 <meta name="claude:search" content="家電や電子機器の取扱説明書・保証書・レシートの写真と購入情報、メモをまとめて管理する製品カルテアプリ。保証期限を自動計算して期限が近い製品を知らせ、ひらがな・カタカナ・漢字の表記ゆれや1文字の打ち間違いがあっても製品を検索できる。登録年数・書類の種類・保証状態で一覧を絞り込める。白と落ち着いた青のスマートフォン向け書類管理ツール。">
 <meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="モノカルテ">
+<meta name="apple-mobile-web-app-title" content="トリセツサーチ">
 <meta name="format-detection" content="telephone=no">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
