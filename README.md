@@ -69,7 +69,7 @@ img{display:block}
   <div class="in">
     <div class="brand">
       <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="3" width="22" height="26" rx="4" fill="#2d5d8c"/><rect x="11" y="1" width="10" height="5" rx="2" fill="#9bb7d4"/><path d="M10 13h12M10 18h12M10 23h7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>
-      <h1>モノカルテ</h1>
+      <h1>トリセツサーチ</h1>
       <span class="cnt" id="count"></span>
       <button class="menu" id="menuBtn" aria-label="メニュー（デモデータの管理）"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button>
     </div>
